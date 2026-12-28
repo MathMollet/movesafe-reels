@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "157d6e83-b463-49bf-ab45-50ba9f803ae2",
-  "currentRevision": null,
+  "currentRevision": "959cbc77-7946-4969-b002-339db81e4e29",
   "pendingChanges": false,
   "files": {
     "assets/audio/vo.mp3": {
@@ -25,16 +25,16 @@
       "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
     },
     "build.py": {
-      "hash": "d1af5826563caed65219c8d246029b57f66b69af71b584b3200794755e390858",
-      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/d1/d1af5826563caed65219c8d246029b57f66b69af71b584b3200794755e390858"
+      "hash": "7fd596fda7bc0e86d091ddb4f9e1bcf8ec7004e2528e221c187b296f21647623",
+      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/7f/7fd596fda7bc0e86d091ddb4f9e1bcf8ec7004e2528e221c187b296f21647623"
     },
     "hyperframes.json": {
       "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
       "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "4e9601028b87f7d9d4cfa0116b4343c073e73a5797da125db8988ab2bdd957d5",
-      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/4e/4e9601028b87f7d9d4cfa0116b4343c073e73a5797da125db8988ab2bdd957d5"
+      "hash": "98f00e1c225ec07bcfad297e4fa366925ee39fa37fd8eb56ec7181b97e7f4f8d",
+      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/98/98f00e1c225ec07bcfad297e4fa366925ee39fa37fd8eb56ec7181b97e7f4f8d"
     },
     "meta.json": {
       "hash": "8dcee439e9dada938e5066579b4df3c74694633ac9235b119bf01045a11cef7c",
@@ -47,9 +47,45 @@
     "vo_words.json": {
       "hash": "9f8eaf8fa10af530865052b54f246145b2b57bb9f42c6ef74f9187d88a617876",
       "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/9f/9f8eaf8fa10af530865052b54f246145b2b57bb9f42c6ef74f9187d88a617876"
+    },
+    "couverture.jpg": {
+      "hash": "9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7",
+      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/92/9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7"
+    },
+    "assets/logo-movesafe.png": {
+      "hash": "c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7",
+      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/c6/c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "959cbc77-7946-4969-b002-339db81e4e29": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798469121121,
+      "endedAt": 1798469121140,
+      "files": {
+        "assets/logo-movesafe.png": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/c6/c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7"
+        },
+        "build.py": {
+          "before": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/d1/d1af5826563caed65219c8d246029b57f66b69af71b584b3200794755e390858",
+          "after": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/7f/7fd596fda7bc0e86d091ddb4f9e1bcf8ec7004e2528e221c187b296f21647623"
+        },
+        "couverture.jpg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/92/9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/4e/4e9601028b87f7d9d4cfa0116b4343c073e73a5797da125db8988ab2bdd957d5",
+          "after": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/98/98f00e1c225ec07bcfad297e4fa366925ee39fa37fd8eb56ec7181b97e7f4f8d"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -493,5 +529,6 @@
       "revision": null
     },
     "retainedRevisions": []
-  }
+  },
+  "pendingArtifactCleanup": []
 }

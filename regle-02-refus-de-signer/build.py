@@ -148,11 +148,7 @@ KEYS = '''<svg viewBox="0 0 300 260" width="300" height="260" overflow="visible"
 <path d="M146 236 L154 236 L150 252 Z" fill="#13141A"/>
 </g></svg>'''
 
-ICON = '''<svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="ig{n}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A2A"/><stop offset="1" stop-color="#FF4A22"/></linearGradient></defs>
-<rect width="100" height="100" rx="23" fill="url(#ig{n})"/>
-<path d="M27 53 L50 32 L73 53" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M33 49 V72 H50" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M53 64 L60 71 L74 56" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
+ICON = '''<img src="assets/logo-movesafe.png" alt="MoveSafe" data-n="{n}" style="display:block;width:100%;height:100%;border-radius:23%"/>'''
 
 TICKS = "".join(
     f'<rect class="tk" id="tk{i}" x="-5" y="-252" width="10" height="{38 if i % 5 == 0 else 26}" rx="5" '
