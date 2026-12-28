@@ -1,0 +1,101 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><style>
+@font-face { font-family: Fraunces; font-weight: 600; src: url('file:///home/claude/car/fonts/fraunces-latin-600-normal.woff2'); }
+@font-face { font-family: Fraunces; font-weight: 700; src: url('file:///home/claude/car/fonts/fraunces-latin-700-normal.woff2'); }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1350px; }
+.s { width:1080px; height:1350px; position:relative; background:#F1F0EB; color:#13141A;
+      font-family:Inter, sans-serif; padding:130px 120px; display:flex; flex-direction:column; justify-content:center; overflow:hidden; }
+.s.dark { background:#13141A; color:#F1F0EB; }
+.top { position:absolute; top:70px; left:120px; right:120px; display:flex; justify-content:space-between; align-items:center;
+        font-size:30px; font-weight:600; color:#676B75; }
+.dark .top { color:#9A9DA6; }
+.num { background:#FFFFFF; border:2px solid #D8D5CC; border-radius:40px; padding:8px 22px; color:#454853; }
+.dark .num { background:#1F2029; border-color:#2E3040; color:#C9CAD0; }
+.brand { display:flex; align-items:center; gap:14px; }
+.dot { width:34px; height:34px; border-radius:9px; background:#FF6B47; }
+.foot { position:absolute; bottom:70px; left:120px; right:120px; display:flex; justify-content:space-between;
+         font-size:28px; color:#676B75; }
+.dark .foot { color:#9A9DA6; }
+.kicker { font-size:34px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#BF3E22; margin-bottom:34px; }
+.dark .kicker { color:#FF8266; }
+h1 { font-family:Fraunces; font-weight:700; font-size:118px; line-height:1.02; letter-spacing:-2px; }
+h2 { font-family:Fraunces; font-weight:600; font-size:84px; line-height:1.06; letter-spacing:-1px; margin-bottom:44px; }
+p { font-size:44px; line-height:1.38; color:#454853; }
+.dark p { color:#C9CAD0; }
+p + p { margin-top:28px; }
+.sub { margin-top:48px; font-size:46px; }
+.acc { color:#BF3E22; }
+.dark .acc { color:#FF8266; }
+.bar { width:120px; height:12px; background:#FF6B47; border-radius:6px; margin-bottom:56px; }
+.big { font-family:Fraunces; font-weight:700; font-size:200px; line-height:1; color:#FF6B47; margin-bottom:30px; }
+.strike { font-family:Fraunces; font-weight:700; font-size:150px; line-height:1; position:relative; display:inline-block; margin:10px 0 50px; }
+.strike::after { content:''; position:absolute; left:-12px; right:-12px; top:52%; height:14px; background:#FF6B47; transform:rotate(-4deg); border-radius:7px; }
+.list { list-style:none; }
+.list li { display:flex; gap:28px; align-items:flex-start; font-size:42px; line-height:1.3; padding:26px 0; border-bottom:2px solid #D8D5CC; }
+.list li:last-child { border-bottom:none; }
+.chk { flex:0 0 52px; height:52px; border-radius:12px; background:#FF6B47; color:#fff; font-weight:700; font-size:32px;
+        display:flex; align-items:center; justify-content:center; margin-top:-2px; }
+.card { background:#FFFFFF; border:2px solid #D8D5CC; border-radius:28px; padding:50px 56px; }
+.ask { margin-top:56px; display:inline-block; background:#FF6B47; color:#fff; font-weight:700; font-size:40px; padding:24px 40px; border-radius:18px; }
+</style></head><body><section class="s dark" id="s1">
+<div class="top"><span class="num">1/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">Entrée · sortie</div>
+<h1>« Deux badges ou un seul ? »</h1>
+<p class="sub">Les lignes de l'état des lieux qu'on remplit <span class="acc">trop vite</span>.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s2">
+<div class="top"><span class="num">2/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="bar"></div>
+<h2>La dernière page, remplie debout dans l'entrée.</h2>
+<p>Les murs, les sols, la cuisine : décrits avec soin.</p>
+<p>Les compteurs et les clés, en trente secondes. C'est pourtant cette page qu'on relit à la sortie, quand il manque quelque chose.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s3">
+<div class="top"><span class="num">3/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">1 · Compteurs</div>
+<h2>Un index sans photo, personne ne peut le vérifier.</h2>
+<p>Notez le <span class="acc">numéro du compteur</span> avec l'index, et photographiez-le.</p>
+<p>Électricité, gaz, eau.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s4">
+<div class="top"><span class="num">4/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">2 · Clés</div>
+<h2>« 3 clés » ne dit pas lesquelles.</h2>
+<p>Porte d'entrée, cave, local vélo : <span class="acc">une ligne chacune</span>.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s5">
+<div class="top"><span class="num">5/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">3 · Badges et télécommandes</div>
+<h2>Comptés un par un.</h2>
+<p>Avec, pour chacun, <span class="acc">ce qu'il ouvre</span> : portail, garage, local poubelles.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s6">
+<div class="top"><span class="num">6/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">4 · Boîte aux lettres</div>
+<h2>La clé qu'on oublie.</h2>
+<p>Souvent, elle n'est pas sur le même anneau que les autres. Elle mérite <span class="acc">sa propre ligne</span>.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s7">
+<div class="top"><span class="num">7/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="kicker">Le mot à bannir</div>
+<div class="strike">trousseau</div>
+<p>Un « trousseau » ne se compte pas. À la sortie, personne ne sait ce qu'il contenait.</p>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s " id="s8">
+<div class="top"><span class="num">8/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<h2>À relire avant de signer</h2>
+<ul class="list">
+<li><span class="chk">✓</span><span>Compteurs : numéro, index, photo</span></li>
+<li><span class="chk">✓</span><span>Clés : une ligne par porte</span></li>
+<li><span class="chk">✓</span><span>Badges et télécommandes : un par un, avec ce qu'ils ouvrent</span></li>
+<li><span class="chk">✓</span><span>Clé de boîte aux lettres</span></li>
+</ul>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section><section class="s dark" id="s9">
+<div class="top"><span class="num">9/9</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="bar"></div>
+<h2>Dans MoveSafe, ces lignes font partie de l'état des lieux.</h2>
+<p>Relevés de compteurs, clés, badges, télécommandes et boîte aux lettres : saisis dans l'EDL et <span class="acc">signés avec lui</span>.</p>
+<div><span class="ask">Enregistrez pour votre prochaine entrée</span></div>
+<div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
+</section></body></html>
