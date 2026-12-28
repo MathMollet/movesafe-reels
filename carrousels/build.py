@@ -18,7 +18,7 @@ body {{ width:1080px; height:1350px; }}
 .num {{ background:#FFFFFF; border:2px solid #D8D5CC; border-radius:40px; padding:8px 22px; color:#454853; }}
 .dark .num {{ background:#1F2029; border-color:#2E3040; color:#C9CAD0; }}
 .brand {{ display:flex; align-items:center; gap:14px; }}
-.dot {{ width:48px; height:48px; border-radius:11px; background:url('file://{ROOT}/logo-movesafe.png') center/cover; }}
+.dot {{ width:64px; height:64px; border-radius:15px; background:url('file://{ROOT}/logo-movesafe.png') center/cover; }}
 .foot {{ position:absolute; bottom:70px; left:120px; right:120px; display:flex; justify-content:space-between;
          font-size:28px; color:#676B75; }}
 .dark .foot {{ color:#9A9DA6; }}
@@ -50,7 +50,7 @@ def page(slides, out_prefix):
     parts = []
     for i, (cls, body) in enumerate(slides, 1):
         parts.append(f"""<section class="s {cls}" id="s{i}">
-<div class="top"><span class="num">{i}/{total}</span><span class="brand"><span class="dot"></span>MoveSafe</span></div>
+<div class="top"><span class="num">{i}/{total}</span><span class="dot"></span></div>
 {body}
 <div class="foot"><span>@movesafe_etat_des_lieux</span><span>movesafe-app.com</span></div>
 </section>""")

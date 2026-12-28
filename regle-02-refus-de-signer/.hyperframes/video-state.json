@@ -48,13 +48,13 @@
       "hash": "9f8eaf8fa10af530865052b54f246145b2b57bb9f42c6ef74f9187d88a617876",
       "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/9f/9f8eaf8fa10af530865052b54f246145b2b57bb9f42c6ef74f9187d88a617876"
     },
-    "couverture.jpg": {
-      "hash": "9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7",
-      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/92/9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7"
-    },
     "assets/logo-movesafe.png": {
       "hash": "c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7",
       "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/c6/c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7"
+    },
+    "couverture.jpg": {
+      "hash": "9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7",
+      "content": "/root/.cache/hyperframes/history/157d6e83-b463-49bf-ab45-50ba9f803ae2/blobs/92/9213826fc9655c5eaeeeda731fbc3bc228018707519c80122e7e579ee9c3d0a7"
     }
   },
   "revisions": {
@@ -565,13 +565,15 @@
   },
   "renders": {
     "latest": {
-      "id": "50286521-aa66-4c3d-b098-1785306188f7",
-      "completedAt": 1798468865361,
+      "id": "48c9daf6-005a-4ea5-80e0-6d36c489a729",
+      "completedAt": 1798469695542,
       "output": "/home/claude/movesafe-reels/regle-02-refus-de-signer/reel.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "959cbc77-7946-4969-b002-339db81e4e29"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "959cbc77-7946-4969-b002-339db81e4e29"
+    ]
   },
   "pendingArtifactCleanup": []
 }

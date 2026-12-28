@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "historyId": "86d32279-ecdf-4e7d-8a0b-6cbef5ca524d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "SPEC.md": {
+      "hash": "42298d12534c1cc28c497f5f174362101c81513aeccda92189bc14f6cb68d10c",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/42/42298d12534c1cc28c497f5f174362101c81513aeccda92189bc14f6cb68d10c"
+    },
+    "assets/audio/vo.mp3": {
+      "hash": "90c9f90068323053606440d63a4b02bd1dd7a8a5131488a5e8f20e768d933da7",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/90/90c9f90068323053606440d63a4b02bd1dd7a8a5131488a5e8f20e768d933da7"
+    },
+    "assets/fonts/InterDisplay-Black.otf": {
+      "hash": "c0ebb676933a45d73d16fea70c875f9f2b711b585c69b15962b7f2a890b5f8e8",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/c0/c0ebb676933a45d73d16fea70c875f9f2b711b585c69b15962b7f2a890b5f8e8"
+    },
+    "assets/fonts/fraunces-latin-600-normal.woff2": {
+      "hash": "0464a46b3d2fb1870df9062cea4a24f9c59fbfab59c0bb97d9cae59fe2c97329",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/04/0464a46b3d2fb1870df9062cea4a24f9c59fbfab59c0bb97d9cae59fe2c97329"
+    },
+    "assets/fonts/fraunces-latin-700-normal.woff2": {
+      "hash": "08ebf8f161a2f6497a5f278cae80a526858b9e1aee3e21009362032d8f0c16fb",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/08/08ebf8f161a2f6497a5f278cae80a526858b9e1aee3e21009362032d8f0c16fb"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/logo-movesafe.png": {
+      "hash": "c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/c6/c6e3ac97cb716ef20fa03b37011ba4e9a2496903798ea085456ff546ba8787b7"
+    },
+    "build.py": {
+      "hash": "09bc3bf4a8911f10a05c2a1153a5097a623181f4ab17a061306b568f969133c5",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/09/09bc3bf4a8911f10a05c2a1153a5097a623181f4ab17a061306b568f969133c5"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "2f3be83070fe1a47091c303c12814e06200f5d6adbc4c4835defc69c8f8efe53",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/2f/2f3be83070fe1a47091c303c12814e06200f5d6adbc4c4835defc69c8f8efe53"
+    },
+    "meta.json": {
+      "hash": "8dcee439e9dada938e5066579b4df3c74694633ac9235b119bf01045a11cef7c",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/8d/8dcee439e9dada938e5066579b4df3c74694633ac9235b119bf01045a11cef7c"
+    },
+    "package.json": {
+      "hash": "7984dfd8fa455f99521d6f0e44c3ff334a86dfe5282e1c0158d0981262cc163f",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/79/7984dfd8fa455f99521d6f0e44c3ff334a86dfe5282e1c0158d0981262cc163f"
+    },
+    "vo_words.json": {
+      "hash": "9a5d8ae94b5f4a31f2a1559cd647f1277f2aa220d58189013d39746827a063c7",
+      "content": "/root/.cache/hyperframes/history/86d32279-ecdf-4e7d-8a0b-6cbef5ca524d/blobs/9a/9a5d8ae94b5f4a31f2a1559cd647f1277f2aa220d58189013d39746827a063c7"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "4bd82871-7773-44bc-bb8a-65e503ed3776",
+      "completedAt": 1798469444720,
+      "output": "/home/claude/movesafe-reels/regle-01-depot-de-garantie/reel.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
