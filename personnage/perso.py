@@ -13,8 +13,8 @@ DEFS='''<defs>
 def eye(x,y,r=34,look=(0,4),lid=.45,skin="#D99C78"):
     c=f"e{x}{y}"
     return f'''<clipPath id="{c}"><circle cx="{x}" cy="{y}" r="{r}"/></clipPath><circle cx="{x}" cy="{y}" r="{r}" fill="#FFFDF8"/>
-    <circle cx="{x+look[0]}" cy="{y+look[1]}" r="{r*.42}" fill="#1B1C22"/><circle cx="{x+look[0]-5}" cy="{y+look[1]-6}" r="{r*.13}" fill="#fff"/>
-    <g class="paupieres" clip-path="url(#{c})"><rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r*lid}" fill="{skin}"/><rect x="{x-r}" y="{y-r+2*r*lid-5}" width="{2*r}" height="6" fill="#5B3324" opacity=".75"/></g>
+    <g clip-path="url(#{c})"><g class="regard"><circle cx="{x+look[0]}" cy="{y+look[1]}" r="{r*.42}" fill="#1B1C22"/><circle cx="{x+look[0]-5}" cy="{y+look[1]-6}" r="{r*.13}" fill="#fff"/></g>
+    <g class="paupieres"><rect x="{x-r}" y="{y-r-80}" width="{2*r}" height="{2*r*lid+80}" fill="{skin}"/><rect x="{x-r}" y="{y-r+2*r*lid-5}" width="{2*r}" height="6" fill="#5B3324" opacity=".75"/></g></g>
     <path d="M{x-r*.8} {y+r+9} Q{x} {y+r+22} {x+r*.8} {y+r+9}" stroke="#7E4A36" stroke-width="5" fill="none" opacity=".45" stroke-linecap="round"/>'''
 def key(x,y,a,s=1,f="url(#or)"):
     return f'<g transform="translate({x} {y}) rotate({a}) scale({s})"><path d="M0 6 a22 22 0 1 0 .1 0z M0 18 a10 10 0 1 1 -.1 0z" fill="{f}" fill-rule="evenodd"/><rect x="-6" y="48" width="12" height="70" rx="4" fill="{f}"/><rect x="4" y="88" width="17" height="9" fill="{f}"/><rect x="4" y="104" width="12" height="9" fill="{f}"/></g>'
@@ -31,7 +31,7 @@ marc=f'''<g filter="url(#om)">
 {eye(240,352)}{eye(360,352)}
 <g class="sourcils" fill="none" stroke="#3B2A24" stroke-width="16" stroke-linecap="round"><path d="M204 300 L272 296"/><path d="M328 278 L398 292"/></g>
 <path d="M300 366 q-26 54 -6 66 q16 8 28 -4" fill="none" stroke="#A9684A" stroke-width="9" stroke-linecap="round"/>
-<path class="bouche" d="M258 482 L344 478" stroke="#6E3527" stroke-width="10" stroke-linecap="round"/></g>
+<path class="bouche" d="M258 482 L344 478" stroke="#6E3527" stroke-width="10" stroke-linecap="round"/><ellipse class="parle" cx="301" cy="482" rx="34" ry="4" fill="#4A1C16"/></g>
 <g class="bras" filter="url(#om)"><path d="M520 900 C560 790 552 690 500 610" stroke="url(#s1)" stroke-width="84" fill="none" stroke-linecap="round"/><path d="M516 640 L478 580" stroke="#F8F5EE" stroke-width="70"/>
 <g class="trousseau" transform="translate(-24 0)"><circle cx="452" cy="636" r="72" fill="none" stroke="url(#or)" stroke-width="11"/>
 {key(392,676,46)}{key(412,694,28,1.08,"#C9CDD6")}{key(438,704,11,1.12)}{key(464,706,-6,1.05,"url(#co)")}{key(490,698,-22,1.08,"#C9CDD6")}{key(510,680,-40,1)}</g>
@@ -49,7 +49,7 @@ sophie=f'''<g filter="url(#om)">
 <g fill="none" stroke="#14151A" stroke-width="11"><rect x="184" y="312" width="108" height="92" rx="34"/><rect x="308" y="312" width="108" height="92" rx="34"/><path d="M292 346 q8 -8 16 0"/></g>
 <g class="sourcils" fill="none" stroke="#1E1715" stroke-width="13" stroke-linecap="round"><path d="M200 296 L276 288"/><path d="M326 268 Q364 256 402 282"/></g>
 <path d="M300 380 q-20 46 -2 56 q12 6 22 -2" fill="none" stroke="#6B3F28" stroke-width="8" stroke-linecap="round"/>
-<path class="bouche" d="M262 488 Q300 478 336 490" stroke="#8C2F22" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path class="bouche" d="M262 488 Q300 478 336 490" stroke="#8C2F22" stroke-width="12" stroke-linecap="round" fill="none"/><ellipse class="parle" cx="299" cy="488" rx="33" ry="4" fill="#4A1C16"/>
 <circle cx="176" cy="420" r="11" fill="url(#or)"/></g>
 <g class="bras" filter="url(#om)"><g transform="rotate(9 450 400)"><rect x="424" y="296" width="54" height="200" rx="16" fill="#3E4252"/><rect x="430" y="306" width="8" height="180" rx="4" fill="#7B8196"/></g>
 <path d="M512 900 C566 760 552 640 490 520" stroke="url(#s2)" stroke-width="80" fill="none" stroke-linecap="round"/><rect x="420" y="434" width="88" height="84" rx="38" fill="url(#sk2)"/><path d="M430 456 h44 M430 478 h46" stroke="#77482F" stroke-width="5" stroke-linecap="round"/>
