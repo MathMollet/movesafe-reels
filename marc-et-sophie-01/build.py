@@ -56,6 +56,7 @@ html=f'''<!doctype html><html lang="fr"><head><meta charset="UTF-8"/><script src
 #bt{{left:270px;top:476px;width:540px;height:112px;border-radius:30px;background:#FF6B47;color:#fff;font-weight:700;font-size:46px}}#bt span{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}}
 #so2{{left:0;width:1080px;top:612px;text-align:center;font:400 27px "DejaVu Sans Mono",monospace;color:#676B75;line-height:1.4}}
 #tampon{{left:662px;top:760px;padding:12px 26px;border:9px solid #2E9E62;border-radius:18px;color:#2E9E62;font-weight:900;font-size:54px;letter-spacing:.02em;font-family:"Inter Display";background:rgba(251,246,234,.8)}}
+#acc{{position:absolute;left:110px;top:290px;width:860px;padding:26px 30px 30px;border-radius:30px;background:#FBF6EA;color:#13141A;text-align:center;font:900 72px/1.16 "Inter Display";letter-spacing:-.025em;box-shadow:0 26px 60px rgba(0,0,0,.45)}}#acc b{{display:inline-block;margin-top:8px;padding:2px 20px 6px;border-radius:12px;background:#FF6B47;color:#fff}}
 </style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="{T}" data-width="1080" data-height="1920" data-motion-blur="on">
 <div class="clip" data-start="0" data-duration="{N}" data-track-index="0" style="position:absolute;inset:0"><div id="cam">
 <svg id="sc" width="10" height="10">{perso.DEFS}<defs><linearGradient id="mu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#332F3C"/><stop offset="1" stop-color="#24222C"/></linearGradient><radialGradient id="ho" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#0A0D16"/><stop offset="1" stop-color="#05060A"/></radialGradient><clipPath id="hc"><path d="{HOLE}"/></clipPath></defs>
@@ -80,11 +81,12 @@ html=f'''<!doctype html><html lang="fr"><head><meta charset="UTF-8"/><script src
 <g id="vis" fill="none" stroke="#FF6B47" stroke-width="12" stroke-linecap="round"><path d="M70 520 V460 H130 M394 460 H454 V520 M454 760 V820 H394 M130 820 H70 V760"/></g></svg>
 <div id="tel"><div id="ecr"><div id="enc"></div><div id="ent"><div>{LOGO}</div>Salon</div>
 <div class="li" id="l0" style="top:170px">Mur du fond<b class="ko" id="e0">Trou</b></div><div class="li" id="l1" style="top:300px">Sol<b class="ok" id="e1">Bon état</b></div><div class="li" id="l2" style="top:430px">Fenêtre<b class="ok" id="e2">Bon état</b></div><div class="li" id="l3" style="top:560px">Porte<b class="ok" id="e3">Bon état</b></div>
-<div class="vig" id="v0" style="left:22px;top:320px">{VI}<span>Entrée 12/01</span></div><div class="vig" id="v1" style="right:22px;top:320px">{VI}<span>Sortie</span></div><div id="ident">Identique ✓</div></div></div>
-<div id="ph0"><svg width="420" height="420" viewBox="2820 370 580 580"><rect x="2820" y="370" width="580" height="580" fill="#F1E7D2"/>{TROU}</svg><span>12/01/2027</span></div>
+<div class="vig" id="v0" style="left:22px;top:320px">{VI}<span>Entrée 12/12</span></div><div class="vig" id="v1" style="right:22px;top:320px">{VI}<span>Sortie</span></div><div id="ident">Identique ✓</div></div></div>
+<div id="ph0"><svg width="420" height="420" viewBox="2820 370 580 580"><rect x="2820" y="370" width="580" height="580" fill="#F1E7D2"/>{TROU}</svg><span>12/12/2026</span></div>
 <div id="icz"></div></div><div class="fl"></div><div id="flash"></div></div>
 <div class="clip" id="fin" data-start="20.7" data-duration="6.3" data-track-index="2"><svg class="per" id="mb" viewBox="0 0 600 900" style="left:266px;top:650px;width:548px;height:822px">{MB}</svg><div class="fl"></div>
 <div class="a" id="lo"><div>{LOGO}</div>MoveSafe</div><div class="a" id="bt"><span id="b1">S'abonner</span><span id="b2">Abonné ✓</span></div><div class="a" id="so2">Source : décret n° 2016-382<br>du 30 mars 2016</div><div class="a" id="tampon">BON ÉTAT</div><div class="a" id="cur" style="left:0;top:0"><svg viewBox="0 0 40 52" width="56" height="72"><path d="M4 3 L4 42 L14 32 L21 48 L28 45 L21 29 L35 29 Z" fill="#13141A" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><div class="a" id="tuile"></div></div>
+<div class="clip" id="accw" data-start="0" data-duration="3.3" data-track-index="6" style="position:absolute;inset:0"><div id="acc">Quand votre collègue<br>écrit <b>« Bon état »</b></div></div>
 {"".join(ch)}<audio id="vo" class="clip" src="assets/audio/vo.mp3" data-start="0" data-duration="27" data-track-index="20" data-volume="1"></audio></div>
 <script>const E={json.dumps(env,separators=(",",":"))};
 const tl=gsap.timeline({{paused:true}}),$=(s)=>document.querySelector(s),A=(s)=>[...document.querySelectorAll(s)],cl=(x)=>Math.min(1,Math.max(0,x)),e=(n)=>gsap.parseEase(n);
@@ -116,6 +118,11 @@ const master=()=>{{const t=tl.time(),c=cam(t);$("#cam").style.transform=`transla
 tl.fromTo("#onde path",{{strokeDasharray:1700,strokeDashoffset:1700}},{{strokeDashoffset:0,duration:.5,ease:"power3.in"}},4.12);tl.to("#onde",{{opacity:0,duration:.2}},4.9);
 tl.fromTo("#cer",{{strokeDasharray:1800,strokeDashoffset:1800}},{{strokeDashoffset:0,duration:.5,ease:"power2.inOut"}},10.88);
 tl.fromTo("#chat",{{y:190}},{{y:0,duration:.35,ease:"back.out(1.6)"}},9.75);
+/* accroche : lisible dès la première image */
+tl.fromTo("#acc",{{scale:1.05,rotation:-1.5}},{{scale:1,rotation:-.5,duration:.35,ease:"back.out(2.5)"}},0);tl.to("#acc",{{scale:1.03,rotation:.6,duration:2.6,ease:"none"}},.35);
+tl.fromTo("#acc b",{{scale:1}},{{scale:1.09,duration:.16,yoyo:true,repeat:1,ease:"power2.out"}},.9);
+tl.to("#acc",{{y:-760,rotation:-7,duration:.32,ease:"power3.in"}},2.95);
+tl.fromTo(".chip",{{opacity:0}},{{opacity:1,duration:.25}},3.2);
 /* ===== jour ===== */
 const IN=(s,t,f,d=.4,z="back.out(1.5)")=>tl.fromTo(s,f,{{opacity:1,x:0,y:0,scale:1,rotation:0,duration:d,ease:z}},t);
 tl.fromTo("#aube",{{opacity:0}},{{opacity:1,duration:.35}},12.95);

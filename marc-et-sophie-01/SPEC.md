@@ -22,3 +22,5 @@
 - Un masque SVG placé dans une scène cachée ne fonctionne plus : chaque copie d'un personnage a ses propres identifiants (`MB`).
 - Tout le texte reste entre 288 et 1 248 px de haut, y compris le tampon.
 - La couverture : image de la chute sans sous-titre, 2 lignes en Inter Display Black.
+- Accroche écrite (`#acc`) : visible dès l'image 0, 8 mots au maximum, sort vers 3 s ; les puces du haut arrivent ensuite.
+- La date affichée sur la photo doit être antérieure à la date de publication.
